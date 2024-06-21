@@ -4,8 +4,9 @@ Google account ownership certificate information:
 <img width="426" alt="image" src="https://github.com/yangwnauthor/vieka/assets/23024009/f0bff7d4-dbdc-4edd-b2bc-6b09a80ba984">
 
 
-2. The following screenshots of the Google Play product support email and the screenshot after logging in to the email can prove that we are the owner of the support email.
-<img width="426" alt="image" src="https://github.com/yangwnauthor/vieka/assets/23024009/f0bff7d4-dbdc-4edd-b2bc-6b09a80ba984">
+2. The following screenshots of the Google Play product support email and the screenshot after logging in to the email can prove that we are the owner of the support email(support@vieka.life).
+<img width="1427" alt="image" src="https://github.com/yangwnauthor/vieka/assets/23024009/1798d5bc-8050-425b-ae95-118cdd997b1f">
+
 
 <img width="1363" alt="image" src="https://github.com/yangwnauthor/vieka/assets/23024009/a93a0622-ed48-4315-804d-d355f99fc2e3">
 
